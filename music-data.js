@@ -99,6 +99,12 @@ const SONGS = [
     dur:    "4:39",
     src:    "https://res.cloudinary.com/deqjuasvw/video/upload/v1777546647/Nina_luuzw9.mp4"
   },
+   {
+    title:  "Teh Hijau",
+    artist: "Tulus",
+    dur:    "3:32",
+    src:    "https://res.cloudinary.com/deqjuasvw/video/upload/v1797761268/Teh_Hijau_ovwsee.mp4"
+  },
 ];
 
 // Untuk preview di index.html (jumlah lagu yang ditampilkan)
