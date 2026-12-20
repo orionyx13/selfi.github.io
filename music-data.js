@@ -105,6 +105,12 @@ const SONGS = [
     dur:    "3:32",
     src:    "https://res.cloudinary.com/deqjuasvw/video/upload/v1797761268/Teh_Hijau_ovwsee.mp4"
   },
+   {
+    title:  "Blue",
+    artist: "Young Kai",
+    dur:    "3:34",
+    src:    "https://res.cloudinary.com/deqjuasvw/video/upload/v1797761991/blue_kyt3vq.mp4"
+  },
 ];
 
 // Untuk preview di index.html (jumlah lagu yang ditampilkan)
