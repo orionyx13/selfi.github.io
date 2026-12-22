@@ -1258,11 +1258,6 @@ const PHOTOS = [
     src:     "https://i.imgur.com/n1IdUuB.png",
     caption: "Me",
     type:    "photo"
-  },     
-  {
-    src:     "https://i.imgur.com/Ob0kpCD.jpeg",
-    caption: "Me",
-    type:    "photo"
   },
   // VIDEO — Contoh (ganti dengan link video kamu)
   {
